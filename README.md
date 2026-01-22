@@ -4,9 +4,10 @@
 ```javascript
 const greg = {
   code: ['JavaScript', 'TypeScript', 'HTML', 'S/CSS', 'PHP', 'C#', 'TSQL', 'PowerShell', 'Liquid'],
-  frameworks: ['Angular', 'NgRx', '.NET Core', 'EF Core', 'Swagger', 'Cypress', 'Jest', 'PHPUnit'],
+  frameworks: ['Angular', '.NET Core', 'EF Core', 'Swagger', 'Cypress', 'Jest', 'PHPUnit'],
   platforms: ['Microsoft Azure', 'Docker', 'Shopify', 'Firebase'],
-  tools: ['CI/CD', 'Azure DevOps/Pipelines', 'Containers', 'Jira', 'Jetbrains', 'VS Code'],
+  tools: ['CI/CD', 'Azure DevOps/Pipelines', 'Containers', 'Jetbrains', 'VS Code'],
+  ai: ['Claude', 'Claude Code', 'ChatGPT', 'continue.dev'],
   architecture: ['microservices', 'spa', 'fullstack', 'RESTful']
 }
 ```
