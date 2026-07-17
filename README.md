@@ -3,11 +3,11 @@
 
 ```javascript
 const greg = {
-  code: ['JavaScript', 'TypeScript', 'HTML', 'S/CSS', 'PHP', 'C#', 'TSQL', 'PowerShell', 'Liquid'],
-  frameworks: ['Angular', '.NET Core', 'EF Core', 'Swagger', 'Cypress', 'Jest', 'PHPUnit'],
-  platforms: ['Microsoft Azure', 'Docker', 'Shopify', 'Firebase'],
+  code: ['English', 'JavaScript', 'TypeScript', 'HTML', 'S/CSS', 'PHP', 'C#', 'TSQL', 'PowerShell', 'Liquid'],
+  frameworks: ['Angular', '.NET Core', 'EF Core', 'Swagger', 'Vitest', 'Jest', 'PHPUnit'],
+  platforms: ['GHE', 'Microsoft Azure', 'Docker', 'Shopify', 'Firebase'],
   tools: ['CI/CD', 'Azure DevOps/Pipelines', 'Containers', 'Jetbrains', 'VS Code'],
-  ai: ['Claude', 'Claude Code', 'ChatGPT', 'continue.dev'],
+  ai: ['Anthropic', 'OpenAI, 'continue.dev'],
   architecture: ['microservices', 'spa', 'fullstack', 'RESTful']
 }
 ```
