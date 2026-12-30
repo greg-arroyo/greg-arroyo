@@ -7,7 +7,7 @@ const greg = {
   frameworks: ['Angular', '.NET Core', 'EF Core', 'Swagger', 'Vitest', 'Jest', 'PHPUnit'],
   platforms: ['GHE', 'Microsoft Azure', 'Docker', 'Shopify', 'Firebase'],
   tools: ['CI/CD', 'Azure DevOps/Pipelines', 'Containers', 'Jetbrains', 'VS Code'],
-  ai: ['Anthropic', 'OpenAI, 'continue.dev'],
+  ai: ['Anthropic', 'OpenAI, 'Hermes Agent', 'continue.dev'],
   architecture: ['microservices', 'spa', 'fullstack', 'RESTful']
 }
 ```
